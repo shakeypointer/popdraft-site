@@ -1,0 +1,260 @@
+<!doctype html>
+<html lang="en" class="no-js">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <title>PopDraft: Draft tonight's game</title>
+  <meta name="description" content="Fantasy sports, one game at a time. Draft real MLB and NFL players with your friends, then watch every play move the score.">
+  <meta name="theme-color" content="#0F2B1D" media="(prefers-color-scheme: dark)">
+  <meta name="theme-color" content="#2F7A4D" media="(prefers-color-scheme: light)">
+  <link rel="canonical" href="https://popdraft.app/">
+  <link rel="icon" href="/favicon.png" type="image/png">
+  <link rel="apple-touch-icon" href="/apple-touch-icon.png">
+  <link rel="preload" href="/assets/fonts/Unbounded-800.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="stylesheet" href="/assets/site.css">
+
+  <!-- What a link preview shows when someone shares popdraft.app (iMessage, WhatsApp, etc.) -->
+  <meta property="og:type" content="website">
+  <meta property="og:url" content="https://popdraft.app/">
+  <meta property="og:site_name" content="PopDraft">
+  <meta property="og:title" content="PopDraft: Draft tonight's game">
+  <meta property="og:description" content="Fantasy sports, one game at a time. Draft real players with your friends and watch every play count.">
+  <meta property="og:image" content="https://popdraft.app/assets/img/og.png">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta name="twitter:card" content="summary_large_image">
+
+  <!-- WHEN THE APP IS ON THE APP STORE: un-comment this line. iPhones then show a
+       "Get PopDraft" bar at the top of the page.
+  <meta name="apple-itunes-app" content="app-id=6801961768">
+  -->
+  <script>document.documentElement.classList.remove('no-js')</script>
+</head>
+<body>
+<!--
+  THESIS: the page is a ballfield at night (or in daylight), and the app is shown doing its one
+  job, a play happening and points popping, instead of a generic app-landing template.
+  OWN-WORLD: the app's own theme: near-black green, turf with chalk lines, gold for the brand and
+  the main action, green/red only for points, Unbounded for big words, Figtree for reading, Poppy.
+  STORY: a friend sent a game code or someone heard of it; they learn it's one-game fantasy with
+  friends, see the real screens, and know how to get in (App Store when live, code steps now).
+  FIRST VIEWPORT: wordmark top-left on turf; "Draft tonight's game." huge at left; lead line;
+  App Store status and "Got a game code?"; right: the live screen in a phone, Poppy beside it,
+  points popping off the screen.
+  FORM: app-landing page in the incumbent world (no concept roll; world and copy were settled).
+-->
+<a class="skip" href="#main">Skip to the page</a>
+
+<header class="field" id="top">
+  <div class="wrap topbar">
+    <a class="wordmark" href="/" aria-label="PopDraft home"><span class="pop">POP</span><span class="draft">DRAFT</span></a>
+    <nav aria-label="Main">
+      <a href="#how" class="hide-sm">How it works</a>
+      <a href="#code">Got a code?</a>
+      <a href="#help" class="hide-sm">Help</a>
+    </nav>
+  </div>
+
+  <div class="wrap hero">
+    <div class="hero-copy">
+      <h1 class="display">Draft <span class="gold">tonight's</span> game.</h1>
+      <p class="lead">Fantasy sports, one game at a time. Pick a baseball or football game, draft the real players with your friends, and watch every play move the score.</p>
+      <div class="cta-row">
+        <!-- WHEN THE APP IS ON THE APP STORE: replace this whole <span> with
+             <a href="https://apps.apple.com/app/id6801961768"> and Apple's official
+             "Download on the App Store" badge. -->
+        <span class="store-soon">
+          <svg viewBox="0 0 22 26" aria-hidden="true"><path d="M18.3 13.8c0-3.3 2.7-4.9 2.8-5-1.5-2.2-3.9-2.5-4.7-2.6-2-.2-3.9 1.2-4.9 1.2-1 0-2.6-1.2-4.2-1.1-2.2 0-4.2 1.3-5.3 3.2-2.3 3.9-.6 9.8 1.6 13 1.1 1.6 2.4 3.3 4.1 3.3 1.6-.1 2.3-1.1 4.2-1.1 2 0 2.5 1.1 4.2 1 1.8 0 2.9-1.6 3.9-3.2 1.2-1.8 1.7-3.6 1.8-3.7-.1 0-3.5-1.3-3.5-5zM15.1 4.2c.9-1.1 1.5-2.6 1.3-4.2-1.3.1-2.9.9-3.8 2-.8 1-1.6 2.5-1.4 4 1.5.1 3-.8 3.9-1.8z"/></svg>
+          <span><small>Coming soon</small><strong>to the App Store</strong></span>
+        </span>
+        <a class="text-link" href="#code">Got a game code?</a>
+      </div>
+    </div>
+
+    <div class="stage" aria-hidden="true">
+      <div class="phone">
+        <picture>
+          <source srcset="/assets/shots/live-light.webp" media="(prefers-color-scheme: light)">
+          <img src="/assets/shots/live-dark.webp" alt="" width="390" height="844" fetchpriority="high">
+        </picture>
+      </div>
+      <div class="poppy"></div>
+      <div class="pop-pill win">+12</div>
+      <div class="pop-pill loss">&minus;3</div>
+    </div>
+  </div>
+</header>
+
+<main id="main">
+  <section class="wrap section-pad" id="how" aria-labelledby="how-title">
+    <h2 class="h2" id="how-title">One game. One draft.<br><span class="gold">Every play counts.</span></h2>
+    <p class="intro">A PopDraft game lasts as long as the real one. Here's a whole night, start to finish.</p>
+
+    <div class="steps-grid">
+      <ol class="steps" style="list-style:none;margin:0;padding:0">
+        <li class="step is-active" data-screen="today">
+          <span class="step-num" aria-hidden="true">1</span>
+          <h3>Pick a game, send the code.</h3>
+          <p>Choose tonight's MLB or NFL matchup and invite your friends with a simple game code.</p>
+          <div class="phone">
+            <picture>
+              <source srcset="/assets/shots/today-light.webp" media="(prefers-color-scheme: light)">
+              <img src="/assets/shots/today-dark.webp" alt="The PopDraft Today screen, listing tonight's games to pick from." width="390" height="844" loading="lazy">
+            </picture>
+          </div>
+        </li>
+        <li class="step" data-screen="draft">
+          <span class="step-num" aria-hidden="true">2</span>
+          <h3>Draft the real players.</h3>
+          <p>Take turns building your team from the athletes taking the field tonight, before first pitch or kickoff.</p>
+          <div class="phone">
+            <picture>
+              <source srcset="/assets/shots/draft-light.webp" media="(prefers-color-scheme: light)">
+              <img src="/assets/shots/draft-dark.webp" alt="The PopDraft draft room, with each player's picks laid out by round." width="390" height="844" loading="lazy">
+            </picture>
+          </div>
+        </li>
+        <li class="step" data-screen="live">
+          <span class="step-num" aria-hidden="true">3</span>
+          <h3>Watch every play count.</h3>
+          <p>Every home run, touchdown and turnover moves the points between you and your friends, the moment it happens.</p>
+          <div class="phone">
+            <picture>
+              <source srcset="/assets/shots/live-light.webp" media="(prefers-color-scheme: light)">
+              <img src="/assets/shots/live-dark.webp" alt="The PopDraft live screen during a game, showing each play and the points it moved." width="390" height="844" loading="lazy">
+            </picture>
+          </div>
+        </li>
+        <li class="step" data-screen="recap">
+          <span class="step-num" aria-hidden="true">4</span>
+          <h3>See who came out on top.</h3>
+          <p>When the final out is made or the clock hits zero, the standings are settled and the bragging rights are yours. Or theirs.</p>
+          <div class="phone">
+            <picture>
+              <source srcset="/assets/shots/recap-light.webp" media="(prefers-color-scheme: light)">
+              <img src="/assets/shots/recap-dark.webp" alt="The PopDraft Recaps screen, showing how past games finished." width="390" height="844" loading="lazy">
+            </picture>
+          </div>
+        </li>
+      </ol>
+
+      <div class="sticky-phone" aria-hidden="true">
+        <div class="phone">
+          <picture class="screen is-active" data-screen="today">
+            <source srcset="/assets/shots/today-light.webp" media="(prefers-color-scheme: light)">
+            <img src="/assets/shots/today-dark.webp" alt="" width="390" height="844" loading="lazy">
+          </picture>
+          <picture class="screen" data-screen="draft">
+            <source srcset="/assets/shots/draft-light.webp" media="(prefers-color-scheme: light)">
+            <img src="/assets/shots/draft-dark.webp" alt="" width="390" height="844" loading="lazy">
+          </picture>
+          <picture class="screen" data-screen="live">
+            <source srcset="/assets/shots/live-light.webp" media="(prefers-color-scheme: light)">
+            <img src="/assets/shots/live-dark.webp" alt="" width="390" height="844" loading="lazy">
+          </picture>
+          <picture class="screen" data-screen="recap">
+            <source srcset="/assets/shots/recap-light.webp" media="(prefers-color-scheme: light)">
+            <img src="/assets/shots/recap-dark.webp" alt="" width="390" height="844" loading="lazy">
+          </picture>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="wrap section-pad statement" aria-label="Why one game">
+    <ul>
+      <li>No season-long commitment.</li>
+      <li>No weekly lineups.</li>
+      <li>No complicated leagues.</li>
+      <li class="yes">Just one game.</li>
+    </ul>
+    <p class="after">Play with your friends, or add a bot when nobody's around. Whether you're into fantasy baseball, fantasy football, or just want game night to mean a little more, every pitch and every snap is worth watching.</p>
+  </section>
+
+  <section class="wrap section-pad" id="code" aria-labelledby="code-title">
+    <div class="code-card">
+      <div>
+        <h2 class="h2" id="code-title">Got a game code from a friend?</h2>
+        <ol class="code-steps">
+          <li><strong>Get PopDraft on your iPhone.</strong> It's coming soon to the App Store.</li>
+          <li>Open the app, go to <strong>Contests</strong>, and type the code under <strong>Have a join code?</strong></li>
+          <li>You're in the waiting room with everyone else. The draft starts when the host is ready.</li>
+        </ol>
+      </div>
+      <div class="join-code-wrap" aria-hidden="true">
+        <div class="join-code"><span>K</span><span>7</span><span>P</span><span>Q</span></div>
+        <p>A game code looks like this</p>
+      </div>
+    </div>
+  </section>
+
+  <section class="wrap section-pad" id="help" aria-labelledby="help-title">
+    <h2 class="h2" id="help-title">Questions</h2>
+    <div class="faq">
+      <details>
+        <summary>Is PopDraft played for real money?</summary>
+        <div class="answer"><p>No. PopDraft keeps score in points. Nothing is bought, sold or paid out in the app.</p></div>
+      </details>
+      <details>
+        <summary>Which sports can I play?</summary>
+        <div class="answer"><p>Baseball (MLB) and football (NFL). Pick any game from that day's schedule on the Home screen.</p></div>
+      </details>
+      <details>
+        <summary>Do I need friends to play?</summary>
+        <div class="answer"><p>No. Add a bot to your contest and draft against it.</p></div>
+      </details>
+      <details>
+        <summary>How do I delete my account?</summary>
+        <div class="answer"><p>In the app, open <strong>Profile</strong> and tap <strong>Delete account</strong>. It permanently erases your account and your data. Our <a href="/privacy/">privacy policy</a> explains exactly what goes.</p></div>
+      </details>
+      <details>
+        <summary>Something's not working. How do I tell you?</summary>
+        <div class="answer"><p>In the app, open <strong>Profile</strong> and tap <strong>Give feedback</strong>. Or email us at <a href="mailto:admin@snapdraft.co">admin@snapdraft.co</a>, and we'll get back to you.</p></div>
+      </details>
+    </div>
+  </section>
+
+  <section class="field close" aria-labelledby="close-title">
+    <div class="wrap close-inner">
+      <div class="poppy" aria-hidden="true"></div>
+      <div class="close-copy">
+        <h2 class="display" id="close-title">Make every game a game worth watching.</h2>
+        <div class="cta-row">
+          <span class="store-soon">
+            <svg viewBox="0 0 22 26" aria-hidden="true"><path d="M18.3 13.8c0-3.3 2.7-4.9 2.8-5-1.5-2.2-3.9-2.5-4.7-2.6-2-.2-3.9 1.2-4.9 1.2-1 0-2.6-1.2-4.2-1.1-2.2 0-4.2 1.3-5.3 3.2-2.3 3.9-.6 9.8 1.6 13 1.1 1.6 2.4 3.3 4.1 3.3 1.6-.1 2.3-1.1 4.2-1.1 2 0 2.5 1.1 4.2 1 1.8 0 2.9-1.6 3.9-3.2 1.2-1.8 1.7-3.6 1.8-3.7-.1 0-3.5-1.3-3.5-5zM15.1 4.2c.9-1.1 1.5-2.6 1.3-4.2-1.3.1-2.9.9-3.8 2-.8 1-1.6 2.5-1.4 4 1.5.1 3-.8 3.9-1.8z"/></svg>
+            <span><small>Coming soon</small><strong>to the App Store</strong></span>
+          </span>
+        </div>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer class="wrap footer on-page">
+  <a class="wordmark" href="#top" aria-label="Back to the top"><span class="pop">POP</span><span class="draft">DRAFT</span></a>
+  <nav aria-label="Footer">
+    <a href="/privacy/">Privacy policy</a>
+    <a href="mailto:admin@snapdraft.co">Contact &amp; support</a>
+  </nav>
+  <p class="fine">&copy; 2026 PopDraft. PopDraft is not affiliated with, endorsed by, or sponsored by Major League Baseball or the National Football League.</p>
+</footer>
+
+<script>
+  // Desktop: as each step scrolls to the middle of the screen, show its screen in the one phone.
+  (function () {
+    var steps = document.querySelectorAll('.step');
+    var screens = document.querySelectorAll('.sticky-phone .screen');
+    if (!('IntersectionObserver' in window) || !steps.length) return;
+    var io = new IntersectionObserver(function (entries) {
+      entries.forEach(function (e) {
+        if (!e.isIntersecting) return;
+        var name = e.target.getAttribute('data-screen');
+        steps.forEach(function (s) { s.classList.toggle('is-active', s === e.target); });
+        screens.forEach(function (p) { p.classList.toggle('is-active', p.getAttribute('data-screen') === name); });
+      });
+    }, { rootMargin: '-45% 0px -45% 0px' });
+    steps.forEach(function (s) { io.observe(s); });
+  })();
+</script>
+</body>
+</html>
