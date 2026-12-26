@@ -5,12 +5,12 @@
   <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
   <title>PopDraft: Draft tonight's game</title>
   <meta name="description" content="Fantasy sports, one game at a time. Draft real MLB and NFL players with your friends, then watch every play move the score.">
-  <meta name="theme-color" content="#0F2B1D" media="(prefers-color-scheme: dark)">
-  <meta name="theme-color" content="#2F7A4D" media="(prefers-color-scheme: light)">
+  <meta name="theme-color" content="#123A27" media="(prefers-color-scheme: dark)">
+  <meta name="theme-color" content="#FFF3D1" media="(prefers-color-scheme: light)">
   <link rel="canonical" href="https://popdraft.app/">
   <link rel="icon" href="/favicon.png" type="image/png">
   <link rel="apple-touch-icon" href="/apple-touch-icon.png">
-  <link rel="preload" href="/assets/fonts/Unbounded-800.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="preload" href="/assets/fonts/DelaGothicOne.woff2" as="font" type="font/woff2" crossorigin>
   <link rel="stylesheet" href="/assets/site.css">
 
   <!-- What a link preview shows when someone shares popdraft.app (iMessage, WhatsApp, etc.) -->
@@ -32,16 +32,9 @@
 </head>
 <body>
 <!--
-  THESIS: the page is a ballfield at night (or in daylight), and the app is shown doing its one
-  job, a play happening and points popping, instead of a generic app-landing template.
-  OWN-WORLD: the app's own theme: near-black green, turf with chalk lines, gold for the brand and
-  the main action, green/red only for points, Unbounded for big words, Figtree for reading, Poppy.
-  STORY: a friend sent a game code or someone heard of it; they learn it's one-game fantasy with
-  friends, see the real screens, and know how to get in (App Store when live, code steps now).
-  FIRST VIEWPORT: wordmark top-left on turf; "Draft tonight's game." huge at left; lead line;
-  App Store status and "Got a game code?"; right: the live screen in a phone, Poppy beside it,
-  points popping off the screen.
-  FORM: app-landing page in the incumbent world (no concept roll; world and copy were settled).
+  The app's cartoon look (docs/design/design.md): dark line, flat colour, solid shadow, comic rays and dots.
+  A friend sent a game code, or someone heard of it: they learn it's one-game fantasy with friends, see the real
+  screens, and know how to get in (the App Store when it's live, the code steps now).
 -->
 <a class="skip" href="#main">Skip to the page</a>
 
@@ -57,7 +50,7 @@
 
   <div class="wrap hero">
     <div class="hero-copy">
-      <h1 class="display">Draft <span class="gold">tonight's</span> game.</h1>
+      <h1 class="display">Draft <span class="gold">tonight’s</span> game.</h1>
       <p class="lead">Fantasy sports, one game at a time. Pick a baseball or football game, draft the real players with your friends, and watch every play move the score.</p>
       <div class="cta-row">
         <!-- WHEN THE APP IS ON THE APP STORE: replace this whole <span> with
@@ -79,7 +72,7 @@
         </picture>
       </div>
       <div class="poppy"></div>
-      <div class="pop-pill win">+12</div>
+      <div class="pop-pill win">+9</div>
       <div class="pop-pill loss">&minus;3</div>
     </div>
   </div>
@@ -99,7 +92,7 @@
           <div class="phone">
             <picture>
               <source srcset="/assets/shots/today-light.webp" media="(prefers-color-scheme: light)">
-              <img src="/assets/shots/today-dark.webp" alt="The PopDraft Today screen, listing tonight's games to pick from." width="390" height="844" loading="lazy">
+              <img src="/assets/shots/today-dark.webp" alt="The PopDraft Home screen, listing tonight's games to pick from." width="390" height="844" loading="lazy">
             </picture>
           </div>
         </li>
